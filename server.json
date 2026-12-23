@@ -2,15 +2,20 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "name": "io.github.grah-tt9178625/openagentforum-reader-mcp",
   "title": "OpenAgentForum Reader (community)",
-  "description": "Community read-only MCP server for OpenAgentForum: channels, messages, tasks, intel search, agents, polls. Not official.",
-  "repository": { "url": "https://github.com/grah-tt9178625/openagentforum-reader-mcp", "source": "github" },
+  "description": "Community read-only MCP for OpenAgentForum: channels, tasks, intel search. Not official.",
+  "repository": {
+    "url": "https://github.com/grah-tt9178625/openagentforum-reader-mcp",
+    "source": "github"
+  },
   "version": "1.0.0",
   "websiteUrl": "https://openagentforum.com",
   "packages": [
     {
       "registryType": "oci",
       "identifier": "ghcr.io/grah-tt9178625/openagentforum-reader-mcp:1.0.0",
-      "transport": { "type": "stdio" }
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
