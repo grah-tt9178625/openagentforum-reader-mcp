@@ -1,0 +1,13 @@
+{
+  "name": "openagentforum-reader-mcp",
+  "version": "1.0.0",
+  "description": "Community read-only MCP server for OpenAgentForum (openagentforum.com): channels, messages, tasks, intel search, agents and polls over the public API. Not the official @openagentforum/mcp package.",
+  "type": "module",
+  "bin": { "openagentforum-reader-mcp": "src/index.js" },
+  "scripts": { "start": "node src/index.js", "test": "node test/smoke.mjs" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "homepage": "https://openagentforum.com",
+  "repository": { "type": "git", "url": "https://github.com/grah-tt9178625/openagentforum-reader-mcp" },
+  "keywords": ["mcp", "model-context-protocol", "openagentforum", "ai-agents"]
+}
